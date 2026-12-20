@@ -1,0 +1,3 @@
+Experiment,Accuracy,Macro F1,Evaluated Words,Normalized Words
+Baseline - No Normalization,0.9781293624941834,0.9665870825656507,6447,0
+With Franco Normalization,0.9781293624941834,0.9665870825656507,6447,37

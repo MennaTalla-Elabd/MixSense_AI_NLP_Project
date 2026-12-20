@@ -1,0 +1,2 @@
+model,best_validation_macro_f1,test_macro_f1,training_loss,best_checkpoint
+XLM-R Base,0.9634599262451348,0.9665870825656507,0.8741382807901461,/kaggle/working/MixSense_Final_Data/Model2_XLMR/checkpoint-365

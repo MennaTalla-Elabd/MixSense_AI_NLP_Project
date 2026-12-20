@@ -1,0 +1,3 @@
+Task,Accuracy,Macro_F1
+LID,0.9812358,0.972999
+Sentiment,0.6261,0.4706

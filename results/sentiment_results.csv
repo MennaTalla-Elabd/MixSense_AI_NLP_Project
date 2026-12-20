@@ -1,0 +1,2 @@
+model,best_validation_macro_f1,test_macro_f1,training_loss,best_checkpoint
+XLM-R Base Sentiment,0.49036889912287074,0.48905716557993845,2.2320591865701878,/kaggle/working/MixSense_Final_Data/Model2_XLMR_Sentiment/checkpoint-752

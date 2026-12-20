@@ -1,0 +1,10 @@
+torch
+transformers
+datasets
+tokenizers
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+accelerate
